@@ -9,11 +9,3 @@ An end-to-end ML project that runs **entirely on your local PC**:
 
 ## Stack
 Python • pandas • scikit-learn • yfinance • Streamlit • matplotlib
-
-## Quickstart
-```bash
-pip install -r requirements.txt
-python src/download.py --tickers AAPL MSFT AMZN GOOGL NVDA SPY --start 2015-01-01
-python src/features.py
-python src/train.py
-streamlit run src/app.py
