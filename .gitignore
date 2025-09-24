@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/**
+!data/.gitkeep
+models/**
+!models/.gitkeep
+outputs/**/*.csv
+.DS_Store
+Thumbs.db
+.vscode/
